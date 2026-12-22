@@ -1,0 +1,78 @@
+{
+  "clauses": [
+    {
+      "excerpt": "P∗ 1/4 (1 + α + √(1 − 2α))",
+      "id": "twoTimeSharpGuessingProbability",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  (∀ (E : tt_Experiment) (α : ℝ), tt_Valid E → tt_pairNSIT E →\n    0 < α → α ≤ 1/2 → tt_LGI E = 1+α →\n    ∀ a b : Bool, tt_p12 E a b ≤ tt_twoTimeGuess α ∧\n      tt_p23 E a b ≤ tt_twoTimeGuess α ∧ tt_p13 E a b ≤ tt_twoTimeGuess α) ∧\n  (∀ α : ℝ, 0 < α → α ≤ 1/2 → ∃ E : tt_Experiment,\n    tt_Valid E ∧ tt_pairNSIT E ∧ tt_LGI E = 1+α ∧\n    tt_p13 E true false = tt_twoTimeGuess α)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c4de57f9e9e6e08cd871827ca8d2a322b7bdb48a",
+  "reading": {
+    "en": {
+      "contribution": "Independent complete Lean proof of the earlier exact result. Positive violation and the three marginal conditions force the first two outcomes to be uniform. Three geometric squared bounds and an elementary bias-budget inequality prove the optimum.",
+      "credit": "Nath, Saha, Home and Sinha prove the exact two-time optimum in Theorem 1, detailed in Appendix A of their fixed second arXiv version. Carli, Melegari and Solinas reproduce it for comparison. The independent Lean proof uses a different Cauchy–Schwarz argument.",
+      "motivation": "Table I explicitly quotes the optimum of the two-time protocol for comparison with the new three-time bound.",
+      "statement": "Under the stated valid qubit model, the three pairwise NSIT conditions, and C12+C23−C13=1+α with 0<α≤1/2, each binary pair probability from any of the three two-measurement protocols is at most (1+α+√(1−2α))/4. For every admissible α, a valid model satisfying the same marginal conditions and LGI value attains that bound in the first-and-third protocol.",
+      "title": "Exact two-time guessing probability in the qubit LGI protocol"
+    },
+    "zh": {
+      "contribution": "独立完整 Lean 证明。正违背及三项边缘一致性迫使前两次结果均匀，再由三项几何平方界与偏置预算得到精确上界。",
+      "credit": "保留源论文及其所引用先前工作的归属。",
+      "motivation": "对固定测量协议的概率与熵结论进行严格核验。",
+      "statement": "在有效单量子比特模型、三项双时刻 NSIT 及 C12+C23−C13=1+α 且 0<α≤1/2 下，任意三组双测量协议的每个二元结果概率均至多为 (1+α+√(1−2α))/4。对每个允许的 α 存在满足同一条件的有效模型在第一第三协议取等。",
+      "title": "单量子比特 LGI 协议的精确双时刻猜测概率"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-025125-A8BC-TwoTimeSharpGuessingProbability",
+  "review_scope": {
+    "boundary_cases": "All positive alpha through one half, general valid final bias and strength, and projective endpoint.",
+    "correspondence": {
+      "conclusion": "Under the stated valid qubit model, the three pairwise NSIT conditions, and C12+C23−C13=1+α with 0<α≤1/2, each binary pair probability from any of the three two-measurement protocols is at most (1+α+√(1−2α))/4. For every admissible α, a valid model satisfying the same marginal conditions and LGI value attains that bound in the first-and-third protocol.",
+      "correspondence": "The Lean target explicitly bounds every member of all three pair tables and proves an attaining model at every violation, matching the maximum over pairs in Equation 10 of Nath et al. A bias budget and all pairwise consistency equations are retained.",
+      "definitions": "Valid Bloch and rotation model with two projective first measurements and a general final binary effect. For each pair, summing over the earlier outcome gives the corresponding later single-time table. Alpha is fixed in the stated positive interval.",
+      "hypotheses": "Valid Bloch and rotation model with two projective first measurements and a general final binary effect. For each pair, summing over the earlier outcome gives the corresponding later single-time table. Alpha is fixed in the stated positive interval.",
+      "reviewer": "site-review-CMv06aU9rRflYvuIGFoD3DXdXS4yaPXiYxhqIoCikgU",
+      "scope": "Page 7, Section IV.B, Table I, two-time bound from reference 19",
+      "source_statement": "Under the stated valid qubit model, the three pairwise NSIT conditions, and C12+C23−C13=1+α with 0<α≤1/2, each binary pair probability from any of the three two-measurement protocols is at most (1+α+√(1−2α))/4. For every admissible α, a valid model satisfying the same marginal conditions and LGI value attains that bound in the first-and-third protocol."
+    },
+    "dependencies": "Finite probability sums, the real logarithm and square root, and for the qubit targets real Bloch rotations.",
+    "domains": "Valid Bloch and rotation model with two projective first measurements and a general final binary effect. For each pair, summing over the earlier outcome gives the corresponding later single-time table. Alpha is fixed in the stated positive interval.",
+    "nonvacuity": "The witness has zero Bloch vector, equal y rotations with cosine (1−√(1−2α))/2, zero bias and unit strength.",
+    "preparer": "site-publication-c4de57f9e9e6e08cd871827ca8d2a322b7bdb48a",
+    "reviewer": "site-review-CMv06aU9rRflYvuIGFoD3DXdXS4yaPXiYxhqIoCikgU",
+    "source_sha256": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543",
+    "target_digest": "70a919215e5f5d1c83ec76e6a28a29de8745adb9c1872cf7ec9fe599075dfc7b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Pingal Pratyush Nath",
+      "Debashis Saha",
+      "Dipankar Home",
+      "Urbasi Sinha"
+    ],
+    "locator": "Page 7, Section IV.B, Table I, two-time bound from reference 19",
+    "path": "README.md",
+    "prior_credit": "Nath, Saha, Home and Sinha prove the exact two-time optimum in Theorem 1, detailed in Appendix A of their fixed second arXiv version. Carli, Melegari and Solinas reproduce it for comparison. The independent Lean proof uses a different Cauchy–Schwarz argument.",
+    "revision": "c4de57f9e9e6e08cd871827ca8d2a322b7bdb48a",
+    "sha256": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543"
+  },
+  "source_digest": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543",
+  "sources": {
+    "README.md": {
+      "sha256": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped Matrix\n\n\nabbrev tt_V3 := Fin 3 → ℝ\nabbrev tt_R3 := Matrix (Fin 3) (Fin 3) ℝ\n\nnoncomputable def tt_normSq (v : tt_V3) : ℝ := v 0 ^ 2 + v 1 ^ 2 + v 2 ^ 2\n\nnoncomputable def tt_dot3 (v w : tt_V3) : ℝ := v 0*w 0 + v 1*w 1 + v 2*w 2\n\nnoncomputable def tt_transverseDot (v w : tt_V3) : ℝ := v 0*w 0 + v 1*w 1\n\nstructure tt_Experiment where\n  n : tt_V3\n  R : tt_R3\n  w : tt_V3\n  a : ℝ\n  b : ℝ\n\nnoncomputable def tt_Valid (E : tt_Experiment) : Prop :=\n  tt_normSq E.n ≤ 1 ∧ E.R.transpose * E.R = 1 ∧ E.R.det = 1 ∧\n  tt_normSq E.w = 1 ∧ 0 ≤ E.b ∧ |E.a| + E.b ≤ 1\n\nnoncomputable def tt_u (E : tt_Experiment) : tt_V3 := fun i => E.R i 2\n\nnoncomputable def tt_t (E : tt_Experiment) : tt_V3 := fun i => E.R i 0 * E.n 0 + E.R i 1 * E.n 1\n\nnoncomputable def tt_r (E : tt_Experiment) : tt_V3 := fun i => tt_t E i + E.n 2 * tt_u E i\n\nnoncomputable def tt_sign (s : Bool) : ℝ := if s then 1 else -1\n\nnoncomputable def tt_p1 (E : tt_Experiment) (s : Bool) : ℝ := (1 + tt_sign s * E.n 2)/2\n\nnoncomputable def tt_p2 (E : tt_Experiment) (s : Bool) : ℝ := (1 + tt_sign s * tt_r E 2)/2\n\nnoncomputable def tt_p3 (E : tt_Experiment) (s : Bool) : ℝ := (1 + tt_sign s * E.a + tt_sign s * E.b * tt_dot3 E.w (tt_r E))/2\n\nnoncomputable def tt_transition12 (E : tt_Experiment) (s₁ s₂ : Bool) : ℝ := (1 + tt_sign s₁*tt_sign s₂*tt_u E 2)/2\n\nnoncomputable def tt_transition23 (E : tt_Experiment) (s₂ s₃ : Bool) : ℝ := (1 + tt_sign s₃*E.a + tt_sign s₂*tt_sign s₃*E.b*E.w 2)/2\n\nnoncomputable def tt_p12 (E : tt_Experiment) (s₁ s₂ : Bool) : ℝ := tt_p1 E s₁ * tt_transition12 E s₁ s₂\n\nnoncomputable def tt_p23 (E : tt_Experiment) (s₂ s₃ : Bool) : ℝ := tt_p2 E s₂ * tt_transition23 E s₂ s₃\n\nnoncomputable def tt_p123 (E : tt_Experiment) (s₁ s₂ s₃ : Bool) : ℝ := tt_p12 E s₁ s₂ * tt_transition23 E s₂ s₃\n\nnoncomputable def tt_p13 (E : tt_Experiment) (s₁ s₃ : Bool) : ℝ :=\n  tt_p1 E s₁ * (1 + tt_sign s₃ * E.a + tt_sign s₁ * tt_sign s₃ * E.b * tt_dot3 E.w (tt_u E))/2\n\n\nnoncomputable def tt_induction (E : tt_Experiment) : Prop :=\n  (∀ a, (∑ b : Bool,tt_p12 E a b)=tt_p1 E a) ∧\n  (∀ a, (∑ c : Bool,tt_p13 E a c)=tt_p1 E a) ∧\n  (∀ b, (∑ c : Bool,tt_p23 E b c)=tt_p2 E b) ∧\n  (∀ a b, (∑ c : Bool,tt_p123 E a b c)=tt_p12 E a b)\n\nnoncomputable def tt_pairNSIT (E : tt_Experiment) : Prop :=\n  (∀ b, (∑ a : Bool,tt_p12 E a b)=tt_p2 E b) ∧\n  (∀ c, (∑ a : Bool,tt_p13 E a c)=tt_p3 E c) ∧\n  (∀ c, (∑ b : Bool,tt_p23 E b c)=tt_p3 E c)\n\nnoncomputable def tt_corr (p : Bool → Bool → ℝ) : ℝ :=\n  ∑ a : Bool, ∑ b : Bool, tt_sign a*tt_sign b*p a b\n\nnoncomputable def tt_LGI (E : tt_Experiment) : ℝ :=\n  tt_corr (tt_p12 E) + tt_corr (tt_p23 E) - tt_corr (tt_p13 E)\n\nnoncomputable def tt_twoTimeGuess (α : ℝ) : ℝ :=\n  (1 + α + Real.sqrt (1 - 2*α))/4\n\ndef wishpool_target_prop : Prop :=\n  (∀ (E : tt_Experiment) (α : ℝ), tt_Valid E → tt_pairNSIT E →\n    0 < α → α ≤ 1/2 → tt_LGI E = 1+α →\n    ∀ a b : Bool, tt_p12 E a b ≤ tt_twoTimeGuess α ∧\n      tt_p23 E a b ≤ tt_twoTimeGuess α ∧ tt_p13 E a b ≤ tt_twoTimeGuess α) ∧\n  (∀ α : ℝ, 0 < α → α ≤ 1/2 → ∃ E : tt_Experiment,\n    tt_Valid E ∧ tt_pairNSIT E ∧ tt_LGI E = 1+α ∧\n    tt_p13 E true false = tt_twoTimeGuess α)\n",
+    "state": "preparing",
+    "target_digest": "70a919215e5f5d1c83ec76e6a28a29de8745adb9c1872cf7ec9fe599075dfc7b"
+  },
+  "target_id": "proposition"
+}

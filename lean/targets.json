@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "70a919215e5f5d1c83ec76e6a28a29de8745adb9c1872cf7ec9fe599075dfc7b",
-      "source": {
-        "revision": "c4de57f9e9e6e08cd871827ca8d2a322b7bdb48a",
-        "path": "README.md",
-        "sha256": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543",
-        "authors": [
-          "Pingal Pratyush Nath",
-          "Debashis Saha",
-          "Dipankar Home",
-          "Urbasi Sinha"
-        ],
-        "locator": "Page 7, Section IV.B, Table I, two-time bound from reference 19",
-        "prior_credit": "Nath, Saha, Home and Sinha prove the exact two-time optimum in Theorem 1, detailed in Appendix A of their fixed second arXiv version. Carli, Melegari and Solinas reproduce it for comparison. The independent Lean proof uses a different Cauchy–Schwarz argument."
-      },
       "reading": {
         "en": {
           "statement": "Under the stated valid qubit model, the three pairwise NSIT conditions, and C12+C23−C13=1+α with 0<α≤1/2, each binary pair probability from any of the three two-measurement protocols is at most (1+α+√(1−2α))/4. For every admissible α, a valid model satisfying the same marginal conditions and LGI value attains that bound in the first-and-third protocol.",
@@ -38,7 +23,46 @@
           "title": "单量子比特 LGI 协议的精确双时刻猜测概率",
           "value": "逐项核验原文中随机性下界及取等条件。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All positive alpha through one half, general valid final bias and strength, and projective endpoint.",
+        "correspondence": {
+          "conclusion": "Under the stated valid qubit model, the three pairwise NSIT conditions, and C12+C23−C13=1+α with 0<α≤1/2, each binary pair probability from any of the three two-measurement protocols is at most (1+α+√(1−2α))/4. For every admissible α, a valid model satisfying the same marginal conditions and LGI value attains that bound in the first-and-third protocol.",
+          "correspondence": "The Lean target explicitly bounds every member of all three pair tables and proves an attaining model at every violation, matching the maximum over pairs in Equation 10 of Nath et al. A bias budget and all pairwise consistency equations are retained.",
+          "definitions": "Valid Bloch and rotation model with two projective first measurements and a general final binary effect. For each pair, summing over the earlier outcome gives the corresponding later single-time table. Alpha is fixed in the stated positive interval.",
+          "hypotheses": "Valid Bloch and rotation model with two projective first measurements and a general final binary effect. For each pair, summing over the earlier outcome gives the corresponding later single-time table. Alpha is fixed in the stated positive interval.",
+          "reviewer": "site-review-CMv06aU9rRflYvuIGFoD3DXdXS4yaPXiYxhqIoCikgU",
+          "scope": "Page 7, Section IV.B, Table I, two-time bound from reference 19",
+          "source_statement": "Under the stated valid qubit model, the three pairwise NSIT conditions, and C12+C23−C13=1+α with 0<α≤1/2, each binary pair probability from any of the three two-measurement protocols is at most (1+α+√(1−2α))/4. For every admissible α, a valid model satisfying the same marginal conditions and LGI value attains that bound in the first-and-third protocol."
+        },
+        "dependencies": "Finite probability sums, the real logarithm and square root, and for the qubit targets real Bloch rotations.",
+        "domains": "Valid Bloch and rotation model with two projective first measurements and a general final binary effect. For each pair, summing over the earlier outcome gives the corresponding later single-time table. Alpha is fixed in the stated positive interval.",
+        "evidence": {
+          "audit_sha256": "6f10483bd77e2ff4ed13530403ca93680f93801fd1375c4bb93a14416f16602d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6068273ba094f83cbd1ca902a0e665e5e2997adb5ae6f63d278614bd04d78323"
+        },
+        "nonvacuity": "The witness has zero Bloch vector, equal y rotations with cosine (1−√(1−2α))/2, zero bias and unit strength.",
+        "preparer": "site-publication-c4de57f9e9e6e08cd871827ca8d2a322b7bdb48a",
+        "reviewer": "site-review-CMv06aU9rRflYvuIGFoD3DXdXS4yaPXiYxhqIoCikgU",
+        "source_sha256": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543",
+        "target_digest": "70a919215e5f5d1c83ec76e6a28a29de8745adb9c1872cf7ec9fe599075dfc7b"
+      },
+      "source": {
+        "authors": [
+          "Pingal Pratyush Nath",
+          "Debashis Saha",
+          "Dipankar Home",
+          "Urbasi Sinha"
+        ],
+        "locator": "Page 7, Section IV.B, Table I, two-time bound from reference 19",
+        "path": "README.md",
+        "prior_credit": "Nath, Saha, Home and Sinha prove the exact two-time optimum in Theorem 1, detailed in Appendix A of their fixed second arXiv version. Carli, Melegari and Solinas reproduce it for comparison. The independent Lean proof uses a different Cauchy–Schwarz argument.",
+        "revision": "c4de57f9e9e6e08cd871827ca8d2a322b7bdb48a",
+        "sha256": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543"
+      },
+      "state": "ready",
+      "target_digest": "70a919215e5f5d1c83ec76e6a28a29de8745adb9c1872cf7ec9fe599075dfc7b"
     }
   }
 }

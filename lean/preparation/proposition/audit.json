@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At half excess the bound is three eighths. Zero is outside this assertion and cannot be inserted by continuity of a formula alone.",
+      "clause": "twoTimeSharpGuessingProbability",
+      "conclusion": "The three simultaneous upper bounds and attainment in the positive then negative outer pair give exactly the maximum across all twelve entries.",
+      "definitions": "The signed correlation combination fixes the excess and each pair table omits the unperformed measurement.",
+      "dependencies": "Nath and collaborators Theorem 1 and supplement A25 through A61 give the optimized bound and the attaining outer pair. At the witness the outer correlation is twice the squared cosine minus one.",
+      "hypotheses": "The three marginal conditions sum over the earlier sign. The two projective tests and pulled back binary effect encode the specified sequential model.",
+      "nonvacuity": "Equal rotations with cosine half of one minus the square root of one minus twice the excess and a mixed state realize the specified witness.",
+      "quantifiers": "Every admissible experiment and positive excess through one half is covered, with all four sign choices per pair. A witness is required separately at each excess.",
+      "scope_and_credit": "The earlier theorem is credited as a written proof. Table I reproduces the optimum and the source is correctly distinguished from the prior derivation in both versions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6068273ba094f83cbd1ca902a0e665e5e2997adb5ae6f63d278614bd04d78323",
+  "repository": "lean4human/L4H-20261222-025125-A8BC-TwoTimeSharpGuessingProbability",
+  "reviewer_operation": "site-review-CMv06aU9rRflYvuIGFoD3DXdXS4yaPXiYxhqIoCikgU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every admissible experiment and positive excess through one half is covered, with all four sign choices per pair. A witness is required separately at each excess. The signed correlation combination fixes the excess and each pair table omits the unperformed measurement. The three marginal conditions sum over the earlier sign. The two projective tests and pulled back binary effect encode the specified sequential model. The three simultaneous upper bounds and attainment in the positive then negative outer pair give exactly the maximum across all twelve entries.",
+  "source_digest": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543",
+  "target_id": "proposition"
+}

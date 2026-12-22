@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-025125-A8BC-TwoTimeSharpGuessingProbability",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "70a919215e5f5d1c83ec76e6a28a29de8745adb9c1872cf7ec9fe599075dfc7b",
+      "source": {
+        "revision": "c4de57f9e9e6e08cd871827ca8d2a322b7bdb48a",
+        "path": "README.md",
+        "sha256": "ccd482ab25ba7a261cd881db6abc7e7c2f8858e26ee08d814c821f07b9d9d543",
+        "authors": [
+          "Pingal Pratyush Nath",
+          "Debashis Saha",
+          "Dipankar Home",
+          "Urbasi Sinha"
+        ],
+        "locator": "Page 7, Section IV.B, Table I, two-time bound from reference 19",
+        "prior_credit": "Nath, Saha, Home and Sinha prove the exact two-time optimum in Theorem 1, detailed in Appendix A of their fixed second arXiv version. Carli, Melegari and Solinas reproduce it for comparison. The independent Lean proof uses a different Cauchy–Schwarz argument."
+      },
+      "reading": {
+        "en": {
+          "statement": "Under the stated valid qubit model, the three pairwise NSIT conditions, and C12+C23−C13=1+α with 0<α≤1/2, each binary pair probability from any of the three two-measurement protocols is at most (1+α+√(1−2α))/4. For every admissible α, a valid model satisfying the same marginal conditions and LGI value attains that bound in the first-and-third protocol.",
+          "title": "Exact two-time guessing probability in the qubit LGI protocol",
+          "value": "Table I explicitly quotes the optimum of the two-time protocol for comparison with the new three-time bound."
+        },
+        "zh": {
+          "statement": "在有效单量子比特模型、三项双时刻 NSIT 及 C12+C23−C13=1+α 且 0<α≤1/2 下，任意三组双测量协议的每个二元结果概率均至多为 (1+α+√(1−2α))/4。对每个允许的 α 存在满足同一条件的有效模型在第一第三协议取等。",
+          "title": "单量子比特 LGI 协议的精确双时刻猜测概率",
+          "value": "逐项核验原文中随机性下界及取等条件。"
+        }
+      }
+    }
+  }
 }
